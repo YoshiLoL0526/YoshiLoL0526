@@ -73,7 +73,6 @@ agénticas como Claude Code y Codex para orquestar subagentes y revisar código.
 
 <!-- ACTIVITY:START -->
 - 🔨 Hizo push a [YoshiLoL0526/screen-recorder](https://github.com/YoshiLoL0526/screen-recorder)
-- 🔨 Hizo push a [YoshiLoL0526/pi-toolkit](https://github.com/YoshiLoL0526/pi-toolkit)
 <!-- ACTIVITY:END -->
 
 ### 📊 Números
