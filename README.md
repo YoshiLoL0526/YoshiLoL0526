@@ -72,7 +72,7 @@ agénticas como Claude Code y Codex para orquestar subagentes y revisar código.
 ### ⚡ Actividad reciente
 
 <!-- ACTIVITY:START -->
-- 🔨 Hizo push a [YoshiLoL0526/screen-recorder](https://github.com/YoshiLoL0526/screen-recorder)
+_Nada por aquí todavía._
 <!-- ACTIVITY:END -->
 
 ### 📊 Números
