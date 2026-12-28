@@ -72,6 +72,7 @@ agénticas como Claude Code y Codex para orquestar subagentes y revisar código.
 ### ⚡ Actividad reciente
 
 <!-- ACTIVITY:START -->
+- 🚀 Publicó [v0.2.0](https://github.com/YoshiLoL0526/resource-monitor/releases/tag/v0.2.0) en [YoshiLoL0526/resource-monitor](https://github.com/YoshiLoL0526/resource-monitor)
 - 🚀 Publicó [v0.1.0](https://github.com/YoshiLoL0526/resource-monitor/releases/tag/v0.1.0) en [YoshiLoL0526/resource-monitor](https://github.com/YoshiLoL0526/resource-monitor)
 <!-- ACTIVITY:END -->
 
