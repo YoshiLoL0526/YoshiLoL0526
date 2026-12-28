@@ -62,17 +62,17 @@ agénticas como Claude Code y Codex para orquestar subagentes y revisar código.
 ### 🔥 En lo que trabajo últimamente
 
 <!-- REPOS:START -->
+- **[resource-monitor](https://github.com/YoshiLoL0526/resource-monitor)** `Rust · ⭐ 0` — Widget de escritorio para Windows que muestra CPU, RAM, GPU, red y disco en tiempo real, escrito en Rust
 - **[vaelgrim-website](https://github.com/YoshiLoL0526/vaelgrim-website)** `TypeScript · ⭐ 0`
 - **[screen-recorder](https://github.com/YoshiLoL0526/screen-recorder)** `Python · ⭐ 0` — Aplicación de escritorio para grabar la pantalla y editar el resultado sin salir de la app. Toda la interfaz está construida con aurora-ui.
 - **[pi-toolkit](https://github.com/YoshiLoL0526/pi-toolkit)** `TypeScript · ⭐ 0`
 - **[planify](https://github.com/YoshiLoL0526/planify)** `TypeScript · ⭐ 0`
-- **[my-portfolio](https://github.com/YoshiLoL0526/my-portfolio)** `Astro · ⭐ 0` — Personal portfolio of Raidel Martínez Santos — trilingual (ES/EN/PT) static site built with Astro, TypeScript and Tailwind CSS. Content collections, View Transitions, command palette and auto-generated PDF CVs.
 <!-- REPOS:END -->
 
 ### ⚡ Actividad reciente
 
 <!-- ACTIVITY:START -->
-_Nada por aquí todavía._
+- 🚀 Publicó [v0.1.0](https://github.com/YoshiLoL0526/resource-monitor/releases/tag/v0.1.0) en [YoshiLoL0526/resource-monitor](https://github.com/YoshiLoL0526/resource-monitor)
 <!-- ACTIVITY:END -->
 
 ### 📊 Números
